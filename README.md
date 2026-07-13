@@ -6,7 +6,7 @@ Interface web moderna e intuitiva desenvolvida para o gerenciamento de finanças
 - **Framework**: React
 - **Linguagem**: TypeScript (TSX)
 - **Estilização**: CSS Modules / Styled Components
-- **Consumo de API**: Axios / Fetch API (com integração via API Key)
+- **Consumo de API**: Fetch API (com integração via API Key)
 
 ## 💻 O que Ele Faz
 - **Dashboard Financeiro**: Exibição clara e visual de receitas, despesas e saldos líquidos gerais, por pessoa e por categoria.
@@ -23,3 +23,6 @@ Interface web moderna e intuitiva desenvolvida para o gerenciamento de finanças
 1. Clone o repositório e instale as dependências:
    ```bash
    npm install
+2. Após instalação, compile o projeto para visualização:
+   ```bash
+   npm run dev
